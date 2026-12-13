@@ -1,0 +1,144 @@
+{
+  "version": "1.0.0",
+  "scope": "Universal yes/no assertion, Acta Math. 231 (2023), Question 5.3; not a classification.",
+  "source_doi": "10.4310/ACTA.2023.v231.n2.a2",
+  "kernel_target": "Hartz.counterexample",
+  "kernel_scope": "Normalized pair in the coefficient model, d=4 and a=231/100. Analytic RKHS identification and open interval are on paper.",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "integrity": "SHA256SUMS also covers this manifest; the checksum file excludes only itself.",
+  "files": [
+    {
+      "path": ".gitignore",
+      "role": "Exclude build products and disposable caches",
+      "bytes": 107,
+      "sha256": "f075b049412aa0f325643d373d601dd778ff0b3ef554f0cd7590822293565370"
+    },
+    {
+      "path": "AUDIT.md",
+      "role": "Source, quantifiers and proof interface",
+      "bytes": 4911,
+      "sha256": "c1ff039781a01cb0ff112016e785d2be1134dc7268dbba5ac0edc18a8e0b18c5"
+    },
+    {
+      "path": "CITATION.cff",
+      "role": "Author and citation metadata",
+      "bytes": 366,
+      "sha256": "897049c3214be3e33583cb558c1ca50b6f1a7c313d1d4a29891550ace552c608"
+    },
+    {
+      "path": "LICENSE",
+      "role": "MIT license",
+      "bytes": 1072,
+      "sha256": "ac1e257415839837a85344e15c988655f5f98ff558aa2a8b4a8c6f5d26e0781c"
+    },
+    {
+      "path": "README.md",
+      "role": "Summary and reproduction instructions",
+      "bytes": 3935,
+      "sha256": "1a0ac947cf6680053d93d08d3c25ffec5fbfedc90d0b8c633c5ca32405fb8405"
+    },
+    {
+      "path": "lean/HartzColumn.lean",
+      "role": "Arbitrary complex input, finite tests and column bound",
+      "bytes": 5465,
+      "sha256": "70966089e1daf171f5e83589ff823014e71f4438dbea1b33212eddfcd7e38d7e"
+    },
+    {
+      "path": "lean/HartzCore.lean",
+      "role": "Local transition, arithmetic and all-degree estimate",
+      "bytes": 6119,
+      "sha256": "5e057dce358814bf31ef0203ee4a3c1123b2cd9190227a6896ad3b17d281ec37"
+    },
+    {
+      "path": "lean/HartzWitness.lean",
+      "role": "Two specific multipliers; strict row separation",
+      "bytes": 7770,
+      "sha256": "aafe43877a62e3f257c49eac13d7619b532ee6ec7680ec441cae9e18fdb180e0"
+    },
+    {
+      "path": "lean/lake-manifest.json",
+      "role": "Exact nine dependency revisions",
+      "bytes": 3134,
+      "sha256": "44e33d922f2a04abaaa5a5cad198863c2a4c2e3ad886b7058ae94f45d2b06a21"
+    },
+    {
+      "path": "lean/lakefile.toml",
+      "role": "Project configuration",
+      "bytes": 297,
+      "sha256": "40703c4009cd03a739b810a31ed36925832d22a08f9b8f73ed1bf15a4aa685be"
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "role": "Lean 4.33.1 toolchain",
+      "bytes": 25,
+      "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+    },
+    {
+      "path": "paper/main.pdf",
+      "role": "Four-page typeset preprint",
+      "bytes": 288945,
+      "sha256": "7c9b29382889ab30e4541a320baa73823c73b1dee4a7375b76ccad2d9c3612eb"
+    },
+    {
+      "path": "paper/main.tex",
+      "role": "Preprint source",
+      "bytes": 11405,
+      "sha256": "940070675692ccc23d319e95ca217c5955e8a41d5eb69122ff474ea4c60e17b2"
+    },
+    {
+      "path": "verification/axioms.txt",
+      "role": "Fifteen dependency reports",
+      "bytes": 1144,
+      "sha256": "94807d99226d37e1d81da85e95b45c88d74123cd2827eaa1e1eff1ce746ac3fc"
+    },
+    {
+      "path": "verification/gram.log",
+      "role": "Recorded independent checks",
+      "bytes": 244,
+      "sha256": "2dd39a6e8b51050925a55dde78853e0db2f0d03f711e90d6f75523bb30138a8c"
+    },
+    {
+      "path": "verification/gram.py",
+      "role": "Independent rational Gram and Schur checks",
+      "bytes": 2172,
+      "sha256": "621f03249b5a589b6e635aa4ee572b7ce4313e5e1301799eaf1dd8223f2c70a3"
+    },
+    {
+      "path": "verification/replay.sh",
+      "role": "Clean sequential kernel and Python replay",
+      "bytes": 1642,
+      "sha256": "8e162940cf4a4803186ccef2ea8c161178542757669bdf963d89f79a7274f677"
+    },
+    {
+      "path": "verification/replay.txt",
+      "role": "Recorded replay with pinned local dependencies",
+      "bytes": 1330,
+      "sha256": "e9db1e80c48acddd331c24f929e7991e3cb9bd26927a0efe41d19a5232acfbd0"
+    },
+    {
+      "path": "verification/verify.log",
+      "role": "Recorded direct checks",
+      "bytes": 521,
+      "sha256": "e49bf0894d039d9bd4cf6ae1c6ab373b16eb1a9cea88e15c0787e2aa180230e8"
+    },
+    {
+      "path": "verification/verify.py",
+      "role": "Exact polynomial and basis checks",
+      "bytes": 4344,
+      "sha256": "53d9dd2d5f3152b2e18537bed9453b6f08a797dbc0a9ea541e82f136524bb33d"
+    },
+    {
+      "path": "paper.json",
+      "role": "Website metadata and Problem Source",
+      "bytes": 1759,
+      "sha256": "5998dbbce7adc55b6198dc33454812d6b440c7bc06895013fd4466197b786e3d"
+    },
+    {
+      "path": ".zenodo.json",
+      "role": "Zenodo preprint metadata and ORCID",
+      "bytes": 1006,
+      "sha256": "4a327f91a30e72debde773cf65724a7e70f447fd5efdde1d6014db7a79f614bb"
+    }
+  ]
+}

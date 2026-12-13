@@ -1,0 +1,27 @@
+{
+  "title": "A two-polynomial counterexample to the contractive column-row property",
+  "authors": [
+    {
+      "given-names": "Yuanhongde",
+      "family-names": "Wang",
+      "orcid": "https://orcid.org/0009-0002-0915-1481"
+    }
+  ],
+  "date": "2026-12-13",
+  "status": "preprint",
+  "version": "1.0.0",
+  "license": "MIT",
+  "pdf": "paper/main.pdf",
+  "tex": "paper/main.tex",
+  "abstract": "On the unit ball in four complex variables with kernel (1−⟨z,w⟩) raised to the power −231/100, two explicit polynomial multipliers form a contractive column but not a contractive row. The column estimate covers every homogeneous degree. This answers the universal constant-one question in Hartz, Acta Mathematica 231 (2023), Question 5.3, without classifying all parameters. Lean checks the normalized counterexample in the weighted coefficient model; the analytic kernel identification and Hilbert-space completion are proved in the paper.",
+  "verification": "Lean 4.33.1 with all 15 probes using only standard axioms; weighted coefficient model at d=4, a=231/100, and exact rational independent verification. Analytic identification and the parameter interval are presented in the paper.",
+  "aiDisclosure": "AI tools assisted in proof development, manuscript, formalization, and verification. Independent preprint, not peer-reviewed.",
+  "sourceVenue": "Acta Mathematica",
+  "sourceUrl": "https://intlpress.com/site/pub/files/_fulltext/journals/acta/2023/0231/0002/ACTA-2023-0231-0002-a002.pdf#page=40",
+  "problemSources": [
+    {
+      "label": "Acta Mathematica 231 (2023) · Hartz, Question 5.3, p. 384",
+      "url": "https://intlpress.com/site/pub/files/_fulltext/journals/acta/2023/0231/0002/ACTA-2023-0231-0002-a002.pdf#page=40"
+    }
+  ]
+}

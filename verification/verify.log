@@ -1,0 +1,5 @@
+all degrees: checked both coordinate parities, five E, odd comparison and u0-tail coefficients (Fraction(499, 250), Fraction(9573, 2500), Fraction(3539, 2500))
+squared row, column, second candidate: 12516880000/5832980307 12502960000/5832980307 75300880000/35188217907
+squared row-minus-column 4640000/1944326769 ratio 156461/156287
+scaled column < 1 < row (squares): 1400331520000/1400748556581 1401890560000/1400748556581
+Fischer commutator and coefficient replay: 3404 basis inputs; row/column witnesses d=4,5,7; PASS

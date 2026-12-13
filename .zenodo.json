@@ -1,0 +1,20 @@
+{
+  "title": "A two-polynomial counterexample to the contractive column-row property",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "On the unit ball in four complex variables with kernel (1−⟨z,w⟩) raised to the power −231/100, two explicit polynomial multipliers form a contractive column but not a contractive row. The column estimate covers every homogeneous degree. This answers the universal constant-one question in Hartz, Acta Mathematica 231 (2023), Question 5.3, without classifying all parameters. Lean checks the normalized counterexample in the weighted coefficient model; the analytic kernel identification and Hilbert-space completion are proved in the paper.",
+  "creators": [
+    {
+      "name": "Wang, Yuanhongde",
+      "orcid": "0009-0002-0915-1481"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "column-row property",
+    "reproducing kernel Hilbert spaces",
+    "holomorphic multipliers",
+    "Lean 4"
+  ]
+}

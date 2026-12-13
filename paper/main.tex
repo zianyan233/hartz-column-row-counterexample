@@ -1,0 +1,268 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,geometry,microtype,xcolor,hyperref}
+\geometry{a4paper,left=28mm,right=28mm,top=23mm,bottom=25mm}
+\definecolor{ink}{HTML}{1B4B6B}
+\hypersetup{colorlinks,linkcolor=ink,citecolor=ink,urlcolor=ink,
+pdftitle={A two-polynomial counterexample to the contractive column-row property},
+pdfauthor={Yuanhongde Wang}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\B}{\mathbb B}
+\newcommand{\C}{\mathbb C}
+\newcommand{\N}{\mathbb N}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\inner}[2]{\langle #1,#2\rangle}
+\newcommand{\floor}[1]{\lfloor #1\rfloor}
+\newcommand{\intervalA}{\frac{1+\sqrt{13}}{2}<a<\frac{3+\sqrt{409}}{10}}
+\setlength{\emergencystretch}{1.2em}
+\raggedbottom
+\title{\vspace{-2em}\bfseries A two-polynomial counterexample\\to the contractive column-row property}
+\author{Yuanhongde Wang}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+On the unit ball in $\C^d$, let $\HH_a$ have reproducing kernel
+$(1-\inner{z}{w})^{-a}$. We give a negative answer to Hartz's
+Question~5.3 on the contractive column-row property in the range
+$1<a<d$. For every $d\ge4$ and an open interval of exponents containing
+$231/100$, the row of multipliers $(p,p^2)$ has strictly larger norm
+than the corresponding column, where $p=z_1^2+z_2^2+z_3^2+z_4^2$.
+We obtain both norms exactly by comparing consecutive homogeneous blocks.
+At the rational exponent, a common rational scaling makes the column
+contractive but not the row.
+\end{abstract}
+
+\section{The question and the counterexample}
+
+Let $\B_d$ be the open unit ball of $\C^d$. For a pair of multipliers
+$\varphi,\psi$ on a reproducing kernel Hilbert space, consider
+\[
+ C_{\varphi,\psi}f=(\varphi f,\psi f),\qquad
+ R_{\varphi,\psi}(f,g)=\varphi f+\psi g.
+\]
+The contractive column-row property requires that every contractive
+column of multipliers give a contractive row. A single pair with
+$\norm{R_{\varphi,\psi}}>\norm{C_{\varphi,\psi}}$ suffices to disprove the
+property: divide the pair by its column norm and append zeros
+\cite[Definition~1.1, p.~346]{Hartz}.
+
+For $a>0$ let $\HH_a$ have kernel $K_a(z,w)=(1-\inner{z}{w})^{-a}$ on
+$\B_d$. Hartz records the constant-one property for $0<a\le1$ and $a\ge d$,
+and a finite constant for each $a,d$. Question~5.3 of
+\cite[p.~384]{Hartz} asks whether one can take constant one in the
+intermediate range. The following result disproves the universal
+assertion. It does not classify every intermediate parameter.
+
+\begin{theorem}\label{thm:main}
+Suppose $d\ge4$ and $\intervalA$. Set
+\[
+ p=\sum_{i=1}^{4}z_i^2,\qquad
+ u_s=\frac{4(s+1)(s+2)}{(a+2s)(a+2s+1)}
+ \quad(s=0,1,\dots).
+\]
+Then $p$ and $p^2$ are multipliers of $\HH_a$ and
+\[
+ \norm{C_{p,p^2}}^2=\max\{u_0(1+u_1),\,u_1(1+u_2)\}
+ \;<\;u_1(1+u_0)=\norm{R_{p,p^2}}^2.
+\]
+\end{theorem}
+
+The mechanism is the order in which the two operators encounter the
+peak $u_1$. A column starting at this peak also uses the following
+weight $u_2$. A row ending just after the peak can use the larger
+preceding weight $u_0$ instead.
+
+\newpage
+\section{The norm on a homogeneous block}
+
+Write $(a)_n=a(a+1)\cdots(a+n-1)$ with $(a)_0=1$. For a multi-index
+$\alpha\in\N^d$ let $b_\alpha=\alpha!/(a)_{|\alpha|}$.
+Taylor expansion of $K_a$ and the multinomial theorem give
+\[
+ K_a(z,w)=\sum_\alpha \frac{z^\alpha\overline{w^\alpha}}{b_\alpha},
+ \qquad
+ \norm{f}^2=\sum_\alpha b_\alpha |f_\alpha|^2
+ \quad\text{for }f(z)=\sum_\alpha f_\alpha z^\alpha .
+\]
+Indeed, in the weighted sequence space the series for $f$ converges
+absolutely and locally uniformly by Cauchy--Schwarz and
+$K_a(z,z)=(1-\norm{z}^2)^{-a}$. Taylor uniqueness identifies sequences
+with functions, and the series for the kernel reproduces those functions.
+Uniqueness of the reproducing kernel space gives the norm formula. In
+particular, polynomials are dense.
+
+Let $H_m$ be the subspace of degree $m$ in the \emph{first four} variables.
+The remaining variables are unrestricted. These blocks are mutually
+orthogonal and their Hilbert sum is $\HH_a$. Multiplication $T$ by $p$,
+initially on polynomials, maps block $m$ into block $m+2$.
+
+\begin{lemma}\label{lem:bound}
+The operator $T$ is bounded, and
+\[
+ \norm{T|_{H_m}}^2\le u_{\floor{m/2}},\qquad
+ \norm{p^{s+1}}^2=u_s\norm{p^s}^2.
+\]
+\end{lemma}
+\begin{proof}
+For an output index $\beta$ put $k_i=\floor{\beta_i/2}$ for $1\le i\le4$
+and $K=\sum_{i=1}^4 k_i$. Weighted Cauchy--Schwarz gives
+\[
+ |(pf)_\beta|^2
+ =\left|\sum_{i:\,k_i>0} f_{\beta-2e_i}\right|^2
+ \le \sum_{i:\,k_i>0}\frac K{k_i}|f_{\beta-2e_i}|^2 .
+\]
+Both sides vanish when $K=0$. Multiply by $b_\beta$ and sum. At an input
+$\alpha$, write $n=|\alpha|$ and $\alpha_i=2t_i+\epsilon_i$ for
+$i\le4$, where $\epsilon_i\in\{0,1\}$. Put $A=\sum_{i=1}^4 t_i$ and
+$E=\sum_{i=1}^4\epsilon_i$, so that $m=2A+E\le n$. The factor multiplying
+$b_\alpha|f_\alpha|^2$ on the right is
+\begin{equation}\label{eq:edge}
+ \sum_{i=1}^4\frac{A+1}{t_i+1}
+ \frac{(\alpha_i+1)(\alpha_i+2)}{(a+n)(a+n+1)}
+ =\frac{4(A+1)(A+E+2)}{(a+n)(a+n+1)} .
+\end{equation}
+Here $(\alpha_i+1)(\alpha_i+2)/(t_i+1)=2(\alpha_i+1+\epsilon_i)$.
+
+Write $m=2s+b$ and $E=2h+b$, where $b\in\{0,1\}$. The numerator
+in~\eqref{eq:edge}, divided by four, becomes
+\[
+ (s-h+1)(s+h+b+2)=(s+1)(s+b+2)-h(h+b+1).
+\]
+The denominator can only decrease upon replacing $n$ by $m$. For $b=0$
+this proves the required bound. For $b=1$ it suffices to note that
+\[
+ \frac{4(s+1)(s+3)}{(a+2s+1)(a+2s+2)}<u_s,
+\]
+since $(s+2)(a+2s+2)-(s+3)(a+2s)=4-a>0$.
+
+\newpage
+As $u_s\to1$, the block bound is uniform. By orthogonality and density
+$T$ extends boundedly to $\HH_a$, and continuity of evaluation makes the
+extension pointwise multiplication by $p$. Thus $T^2=M_{p^2}$ as well.
+
+For $f=p^s$ every input index has $n=m=2s$ and $E=0$. At any nonzero
+output $\beta=(2k_1,\ldots,2k_4,0,\ldots,0)$, the input coefficients
+$s!k_i/(k_1!\cdots k_4!)$ are proportional to the Cauchy--Schwarz
+weights $k_i$. All other outputs have no nonzero contributions.
+Consequently equality holds at every step for $p^s$.
+\end{proof}
+
+\section{Comparing the two norms}
+
+Set $x=a(a+1)$. The numerator of $u_0-u_s$, over the positive
+denominator $x(a+2s)(a+2s+1)$, is
+\[
+ 4s\big((8-x)s+8a+4-3x\big).
+\]
+The affine expression in parentheses is negative at $s=1$ and
+positive at $s=2$. These two conditions reduce to $a^2-a-3>0$ and
+$5a^2-3a-20<0$, exactly the interval of Theorem~\ref{thm:main} for
+positive $a$. The affine expression therefore has positive slope, so
+\begin{equation}\label{eq:peak}
+ u_1>u_0>u_s\qquad(s\ge2).
+\end{equation}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+On $H_m$, put $s=\floor{m/2}$. Lemma~\ref{lem:bound} bounds the
+squared column norm by $u_s(1+u_{s+1})$. Images of distinct input
+blocks are orthogonal in the direct sum. For $s\ge2$ the bound is
+at most $u_0(1+u_1)$. Testing on $1$ and $p$ attains the two
+candidates at $s=0,1$, respectively.
+
+Write $f_m,g_m$ for the block components of two inputs. The output of
+the row in $H_{m+2}$ is $Tf_m+T^2g_{m-2}$, with negative subscripts
+interpreted as zero. For $m<2$ its squared norm is at most
+$u_0\norm{f_m}^2$. Otherwise the squared norm is bounded above by
+\[
+ u_s\big(\norm{f_m}+\sqrt{u_{s-1}}\norm{g_{m-2}}\big)^2
+ \le u_s(1+u_{s-1})\big(\norm{f_m}^2+\norm{g_{m-2}}^2\big).
+\]
+The largest factor is $u_1(1+u_0)$: for $s\ge2$ it is at most
+$u_0(1+u_1)$, which is strictly smaller by~\eqref{eq:peak}.
+Each input component occurs once, so summing gives the row upper bound.
+The input $(p,u_0\cdot1)$ has squared norm $u_0+u_0^2$ and output
+$(1+u_0)p^2$. Its squared norm quotient is
+\[
+ \frac{(1+u_0)^2u_0u_1}{u_0+u_0^2}=u_1(1+u_0).
+\]
+Finally $u_1(1+u_2)<u_1(1+u_0)$ by~\eqref{eq:peak}, so the second
+column candidate too is strictly smaller than the row norm squared.
+\end{proof}
+
+\paragraph{Norm tests without a fixed truncation.}
+For any complex coefficient sequence and finite index set $S$, put
+$E_S(f)=\sum_{\alpha\in S}b_\alpha|f_\alpha|^2$. The nonnegative series
+defining the squared norm is the supremum of these sums. Thus $f$
+belongs to the space precisely when there is a finite upper bound.
+The squared norm of a pair is likewise the supremum of
+$E_U(f)+E_V(g)$ over independent finite $U,V$. A contraction inequality
+can therefore be tested by asking whether \emph{every} common bound on
+the input sums also bounds all output sums. This is the formulation
+used below. We do not infer an upper bound from one finite section.
+
+\newpage
+\section{A rational witness and its verification}
+
+Take $d=4$ and $a=231/100$. The two polynomial signs used in
+\eqref{eq:peak} are $261/10000$ and $-499/2000$. Direct substitution
+gives
+\[
+ u_0=\frac{80000}{76461},\qquad
+ u_1=\frac{80000}{76287},\qquad
+ u_2=\frac{480000}{461261}.
+\]
+Here $u_0(1+u_1)>u_1(1+u_2)$. Applying the \emph{same} rational
+factor $28/41$ to both multipliers gives
+\[
+ (\varphi,\psi)=\left(\frac{28}{41}p,\frac{28}{41}p^2\right),\qquad
+ \norm{C_{\varphi,\psi}}^2=\frac{1400331520000}{1400748556581}
+ <1<
+ \frac{1401890560000}{1400748556581}=\norm{R_{\varphi,\psi}}^2.
+\]
+
+\paragraph{Coefficient certificate.}
+The accompanying Lean theorem \texttt{Hartz.counterexample} proves
+column contractivity and failure of row contractivity for this scaled
+pair in the coefficient model. A complex sequence is represented by two
+real sequences. For every input whose squared weighted sums over all
+finite sets are at most $B$, the theorem bounds the combined squared
+sums of both column outputs on \emph{arbitrary} finite sets by $B$.
+The corresponding row implication fails for the explicit input of
+Section~3. The certificate checks the convolution, the all-degree bounds
+and the strict finite output witness. The interpretation of the weighted
+space as the analytic kernel space, and passage from bounded partial
+sums to the Hilbert norm, use the standard arguments in Sections~2 and~3 and
+are not formalized. The open parameter interval and the exact norm
+identities are proved here on paper.
+
+\paragraph{An independent check of the block estimate.}
+Use the Fischer norm on polynomials in the first four variables, with
+orthogonal monomials of squared norm $\alpha!$. Multiplication by $p$
+has adjoint $\Delta=\sum_{i=1}^4\partial_i^2$ in this norm. On degree
+$m$ the product rule gives
+\[
+ \Delta(pf)=p\Delta f+(4m+8)f,\qquad
+ \norm{pf}_F^2=\norm{\Delta f}_F^2+(4m+8)\norm{f}_F^2 .
+\]
+The squared operator norm $B_m$ of this multiplication from degree $m$
+thus satisfies $B_m=4m+8+B_{m-2}$, with $B_{-1}=B_{-2}=0$, by equality
+of adjoint norms. Hence $B_{2s}=4(s+1)(s+2)$ and $B_{2s+1}=4(s+1)(s+3)$.
+For fixed extra exponents $\gamma$ the squared norm on block $m$ is
+$\gamma!/(a)_{m+|\gamma|}$ times the Fischer norm squared. Therefore
+the squared multiplication norm is $B_m$ divided by
+$(a+m+|\gamma|)(a+m+|\gamma|+1)$, recovering Lemma~\ref{lem:bound}'s
+upper bound without a finite truncation.
+
+\paragraph{Disclosure.}
+AI assistance was used in developing the argument, preparing the
+manuscript, writing the formalization, and checking the calculations.
+
+\begin{thebibliography}{1}
+\bibitem{Hartz} M.~Hartz, Every complete Pick space satisfies the
+column-row property, \emph{Acta Math.} \textbf{231} (2023), 345--386.
+\href{https://doi.org/10.4310/ACTA.2023.v231.n2.a2}{doi:10.4310/ACTA.2023.v231.n2.a2}.
+\end{thebibliography}
+\end{document}

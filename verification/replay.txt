@@ -1,0 +1,18 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'Hartz.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hartz.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hartz.local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hartz.wt_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hartz.edge_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hartz.cauchy_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hartz.collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hartz.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hartz.complex_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hartz.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hartz.two_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hartz.column_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hartz.inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hartz.row_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hartz.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+15 standard-only axiom reports.
+All three modules and both exact checks passed.
