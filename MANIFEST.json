@@ -35,8 +35,8 @@
     {
       "path": "README.md",
       "role": "Summary and reproduction instructions",
-      "bytes": 3935,
-      "sha256": "1a0ac947cf6680053d93d08d3c25ffec5fbfedc90d0b8c633c5ca32405fb8405"
+      "bytes": 4044,
+      "sha256": "7051324d955b78f59a17d0737a607dd7158ebc6c661d3f4c3021af9ece34f90c"
     },
     {
       "path": "lean/HartzColumn.lean",
@@ -131,8 +131,8 @@
     {
       "path": "paper.json",
       "role": "Website metadata and Problem Source",
-      "bytes": 1759,
-      "sha256": "5998dbbce7adc55b6198dc33454812d6b440c7bc06895013fd4466197b786e3d"
+      "bytes": 1795,
+      "sha256": "75b25923486e64224a38822dc44c4910d1e20e2709c3df2f0f8e52b67d030500"
     },
     {
       "path": ".zenodo.json",
